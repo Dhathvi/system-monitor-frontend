@@ -3,8 +3,8 @@ import { io } from 'socket.io-client';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer, ReferenceLine } from 'recharts';
 import './App.css';
 
-const API_BASE = 'http://localhost:5000/api';
-const SOCKET_URL = 'http://localhost:5000';
+const API_BASE = 'https://system-monitor-backend-1m5u.onrender.com/api';
+const SOCKET_URL = 'https://system-monitor-backend-1m5u.onrender.com';
 const MAX_POINTS = 20;
 
 function formatRow(row) {
